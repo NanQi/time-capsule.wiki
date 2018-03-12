@@ -3,4 +3,11 @@
 
 翻墙问题可以直接使用github安装：
 [[https://github.com/MetaMask/metamask-extension/releases][https://github.com/MetaMask/metamask-extension/releases]]
-* 
+* 创建或导入帐号
+关于MetaMask使用，这里不详细讲解，根据引导创建或导入帐号（创建帐号记得保存助记符），然后切换到Rinkeby测试网络（点击左上方切换），暂时只在Rinkeby测试网部署智能合约。
+* 获取ETH
+Rinkeby测试网的获取办法可自行百度，[[https://www.rinkeby.io/#faucet][https://www.rinkeby.io/#faucet]]，推荐使用tweet帐号获取ETH，原来似乎还可以使用gits，但是一直没能成功。
+* 开始使用
+现在即可使用时间胶囊，埋下胶囊因为需要在区块链上永久保存时间胶囊，所以需要支付相应的ETH，挖出则不需要，因为随机数使用now，即最后区块的时间戳，所以在一段时间内挖出的一直是同一个胶囊。埋下胶囊后需要经过节点确认，刚埋下无法在我的胶囊中查看到属于正常情况，稍后就可以看到。
+* 还有问题
+如果还有什么问题，可以直接给我发Issues，或联系我微信（nanqi_0506）
